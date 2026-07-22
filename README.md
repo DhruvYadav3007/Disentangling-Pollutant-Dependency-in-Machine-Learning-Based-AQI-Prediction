@@ -393,10 +393,10 @@ University School of Information, Communication and Technology (USIC&T)
 Guru Gobind Singh Indraprastha University, Delhi, India  
 Email: developerdhruvyadav@gmail.com
 
-**Sonam**  
+**Dr. Sonam**  
 University School of Information, Communication and Technology (USIC&T)  
 Guru Gobind Singh Indraprastha University, Delhi, India  
-Email: sonammathur57@gmail.com
+
 
 ## 🙏 Acknowledgments
 
