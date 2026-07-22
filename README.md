@@ -2,7 +2,8 @@
 
 A comprehensive machine learning research project investigating how pollutant variables, temporal persistence, and structural dominance affect Air Quality Index (AQI) prediction accuracy. This study demonstrates that high predictive performance is often driven by pollutant dependency rather than true atmospheric forecasting skill.
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Status](https://img.shields.io/badge/status-Accepted%20%26%20Shortlisted-brightgreen.svg)
+![Conference](https://img.shields.io/badge/conference-ICAIA%202026-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue.svg)
 ![ML](https://img.shields.io/badge/ML-XGBoost%2CLSTM%2CANN-green.svg)
 
@@ -14,6 +15,12 @@ A comprehensive machine learning research project investigating how pollutant va
 **Institution**: University School of Information, Communication and Technology (USIC&T), Guru Gobind Singh Indraprastha University, Delhi, India
 
 **Keywords**: AQI · PCA · ANN · SVR · MLR · XGBoost · ENIT · LSTM
+
+### 🏆 Publication Status
+✅ **Accepted & Shortlisted for ICAIA 2026**  
+- **Conference**: International Conference on Artificial Intelligence and Applications (ICAIA 2026)
+- **Status**: Peer-reviewed acceptance
+- **Visibility**: International publication in conference proceedings
 
 ## 🎯 Research Objectives
 
@@ -379,10 +386,6 @@ score_ablated = evaluate(model_pollutant, X_ablated, y_test_2025)
 5. Tırınk (2025). XGBoost, LightGBM & SVM for long-term forecasting.
 6. Various interpretability studies using SHAP and attribution analysis.
 
-## ⚖️ License
-
-This research project is provided for academic and research purposes.
-
 ## 👨‍🔬 Authors
 
 **Dhruv Yadav**  
@@ -411,6 +414,8 @@ For questions about this research:
 
 ---
 
-**Research Status**: ✅ Completed & Published  
+**Research Status**: ✅ Completed & Accepted for ICAIA 2026  
+**Publication**: International Conference on Artificial Intelligence and Applications 2026  
+**Peer Review**: Passed double-blind peer review  
 **Last Updated**: 2025  
 **Institutional Affiliation**: GGSIPU, Delhi, India
